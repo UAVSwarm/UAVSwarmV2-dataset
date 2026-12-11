@@ -24,8 +24,10 @@ UAVSwarmV2 dataset has undergone a comprehensive upgrade based on the first gene
 ## Citation:
 1. [Chuanyun Wang; Yang Su; Jingjing Wang; et al. UAVSwarm Dataset: An Unmanned Aerial Vehicle Swarm Dataset for Multiple Object Tracking[J]. Remote Sensing. 2022, 14, 2601.](https://www.mdpi.com/2072-4292/14/11/2601)
 2. [Chuanyun Wang; Linlin Meng; Qian Gao; et al. A Lightweight UAV Swarm Detection Method Integrated Attention Mechanism[J]. Drones 2023, 7, 13.](https://www.mdpi.com/2504-446X/7/1/13)
-3. [王传云, 苏阳, 王琳霖, 等. 面向反制无人机集群的多目标连续鲁棒跟踪算法[J]. 航空学报, 2024, 45(7): 329017. Chuanyun Wang; Yang Su; Linlin Wang; et al. Multiple object continuous robust tracking algorithm for Anti-UAV swarm[J]. Acta Aeronautica et Astronautica Sinica, 2024, 45(7): 329017-329017.(in Chinese)](https://hkxb.buaa.edu.cn/CN/10.7527/S1000-6893.2023.29017)
-4. [王传云, 卢杨, 王田, 等. 融合拓扑感知的无人机集群双重关联多目标跟踪方法[J]. 工程科学学报, 2026, 48(9): 2067-2077.WANG Chuanyun; LU Yang; WANG Tian; et al. Topology-aware dual-association multi-object tracking for UAV swarms[J]. Chinese Journal of Engineering, 2026, 48(9): 2067-2077.(in Chinese)](https://cje.ustb.edu.cn/article/doi/10.13374/j.issn2095-9389.2026.02.06.004)
+3. [王传云, 苏阳, 王琳霖, 等. 面向反制无人机集群的多目标连续鲁棒跟踪算法[J]. 航空学报, 2024, 45(7): 329017.
+Chuanyun Wang; Yang Su; Linlin Wang; et al. Multiple object continuous robust tracking algorithm for Anti-UAV swarm[J]. Acta Aeronautica et Astronautica Sinica, 2024, 45(7): 329017-329017.(in Chinese)](https://hkxb.buaa.edu.cn/CN/10.7527/S1000-6893.2023.29017)
+4. [王传云, 卢杨, 王田, 等. 融合拓扑感知的无人机集群双重关联多目标跟踪方法[J]. 工程科学学报, 2026, 48(9): 2067-2077.
+   WANG Chuanyun; LU Yang; WANG Tian; et al. Topology-aware dual-association multi-object tracking for UAV swarms[J]. Chinese Journal of Engineering, 2026, 48(9): 2067-2077.(in Chinese)](https://cje.ustb.edu.cn/article/doi/10.13374/j.issn2095-9389.2026.02.06.004)
 
 
 ## 📌 初代 UAVSwarm 数据集
